@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    margin: 0;
+}
+
+:root{
+    --dark_gray: rgb(39, 39, 45);
+}
+
+header{
+    padding: 40px;
+    background-color: rgb(39, 39, 45);
+    width: 100%;
+}
+
+.header_top{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_logo{
+    width: 90px;
+    height: 90px;
+    background-color: #fff;
+    border-radius: 50%;
+    padding: 10px;
+
+}
+
+.options{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+
+.header_bottom{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 300px;
+}
+
+.header_bottom_img{
+    height: 300px;
+}
+.header_link:hover{
+    border-radius: 50px;
+    padding: 5px;
+    background-color: #000;
+    transition: 0.5s;
+
+}
+
+
+.content-contact{
+    width: 90vh;
+    height: 70vh;
+    display: grid;
+    background-color: rgb(229, 231, 231);
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.title{
+    margin: 5px 0 0 0;
+}
+
+.img{
+    width: 5vh;
+    margin: 25px;
+    cursor: pointer;
+}
+
+.form-container {
+    background: #fff;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.contact{
+    margin-bottom: 15px;
+}
+
+.contact label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.input-name{
+    width: 38vh;
+}
+
+.name{ 
+    display: flex; 
+    gap: 15px; 
+    justify-content: center;
+}
+
+
+.submit-btn {
+    width: 30%;
+    background: var(--dark_gray);
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    }
+
+    .submit-btn:hover {
+    background: #15182e;
+    }
+
